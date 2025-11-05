@@ -1,4 +1,0 @@
-#Methodology
-
-This is very...
-
